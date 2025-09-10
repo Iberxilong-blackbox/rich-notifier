@@ -32,9 +32,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/rich-notifier"
-Repository = "https://github.com/yourusername/rich-notifier.git"
-Issues = "https://github.com/yourusername/rich-notifier/issues"
+Homepage = "https://github.com/Iberxilong-blackbox/rich-notifier"
+Repository = "https://github.com/Iberxilong-blackbox/rich-notifier.git"
+Issues = "https://github.com/Iberxilong-blackbox/rich-notifier/issues"
 
 [project.optional-dependencies]
 dev = [
